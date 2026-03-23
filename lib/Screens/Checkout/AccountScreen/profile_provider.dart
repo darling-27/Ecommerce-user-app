@@ -1,0 +1,2 @@
+export 'profileProvider.dart';
+
