@@ -52,6 +52,7 @@ class ApiService {
       headers: await _getHeaders(),
       body: jsonEncode({'token': token, 'password': newPassword}),
     );
+
   }
 
   static Future<http.Response> getProfile() async {
